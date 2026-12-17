@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1",
-  "notes": "Телефон дзвонить: сповіщення на погашений екран, прив'язка камерою одним кроком, чати і відповіді з телефона",
-  "pub_date": "2026-12-17T02:37:34Z",
+  "version": "1.2.2",
+  "notes": "Анкета більше не стоїть у черзі як чоловік, що чекає",
+  "pub_date": "2026-12-17T03:14:33Z",
   "downloads": {
-    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.1/Dating-Chat-Assistant-1.2.1-AppleSilicon.dmg",
-    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.1/Dating-Chat-Assistant-1.2.1-Intel.dmg",
-    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.2.1/Dating-Chat-Assistant-1.2.1-Catalina-Intel.dmg",
-    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.2.1/Dating.Chat.Assistant.Setup.1.2.1.exe"
+    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.2/Dating-Chat-Assistant-1.2.2-AppleSilicon.dmg",
+    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.2/Dating-Chat-Assistant-1.2.2-Intel.dmg",
+    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.2.2/Dating-Chat-Assistant-1.2.2-Catalina-Intel.dmg",
+    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.2.2/Dating.Chat.Assistant.Setup.1.2.2.exe"
   }
 }
