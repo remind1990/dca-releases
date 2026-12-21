@@ -1,11 +1,11 @@
 {
-  "version": "1.2.4",
-  "notes": "Відповідь із телефона на дейтингу тепер доходить",
-  "pub_date": "2026-12-19T21:53:20Z",
+  "version": "1.2.5",
+  "notes": "Анкета чоловіка з телефона: фото, VIP, вік, країна, сімейний стан і номер анкети",
+  "pub_date": "2026-12-21T01:02:57Z",
   "downloads": {
-    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.4/Dating-Chat-Assistant-1.2.4-AppleSilicon.dmg",
-    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.4/Dating-Chat-Assistant-1.2.4-Intel.dmg",
-    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.2.4/Dating-Chat-Assistant-1.2.4-Catalina-Intel.dmg",
-    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.2.4/Dating.Chat.Assistant.Setup.1.2.4.exe"
+    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.5/Dating-Chat-Assistant-1.2.5-AppleSilicon.dmg",
+    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.2.5/Dating-Chat-Assistant-1.2.5-Intel.dmg",
+    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.2.5/Dating-Chat-Assistant-1.2.5-Catalina-Intel.dmg",
+    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.2.5/Dating.Chat.Assistant.Setup.1.2.5.exe"
   }
 }
