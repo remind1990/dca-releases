@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "notes": "Копайлот з телефона: кнопка «Suggest a reply» — підказку пише ваш домашній компʼютер",
-  "pub_date": "2026-12-25T20:00:47Z",
+  "version": "1.3.1",
+  "notes": "Позначка «чекає на відповідь» більше не зникає, з оповіщення на телефоні одразу в чат",
+  "pub_date": "2026-12-26T15:17:37Z",
   "downloads": {
-    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.3.0/Dating-Chat-Assistant-1.3.0-AppleSilicon.dmg",
-    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.3.0/Dating-Chat-Assistant-1.3.0-Intel.dmg",
-    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.3.0/Dating-Chat-Assistant-1.3.0-Catalina-Intel.dmg",
-    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.3.0/Dating.Chat.Assistant.Setup.1.3.0.exe"
+    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.3.1/Dating-Chat-Assistant-1.3.1-AppleSilicon.dmg",
+    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.3.1/Dating-Chat-Assistant-1.3.1-Intel.dmg",
+    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.3.1/Dating-Chat-Assistant-1.3.1-Catalina-Intel.dmg",
+    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.3.1/Dating.Chat.Assistant.Setup.1.3.1.exe"
   }
 }
