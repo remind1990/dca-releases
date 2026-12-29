@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "notes": "Вимикач переглядів тепер глушить і «Is online!» та інші сповіщення сайту. На телефоні: «Translate» просто у списку.",
-  "pub_date": "2026-12-29T14:57:55Z",
+  "version": "1.4.2",
+  "notes": "Переклад на телефоні тепер приходить за кілька секунд.",
+  "pub_date": "2026-12-29T15:32:05Z",
   "downloads": {
-    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.4.1/Dating-Chat-Assistant-1.4.1-AppleSilicon.dmg",
-    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.4.1/Dating-Chat-Assistant-1.4.1-Intel.dmg",
-    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.4.1/Dating-Chat-Assistant-1.4.1-Catalina-Intel.dmg",
-    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.4.1/Dating.Chat.Assistant.Setup.1.4.1.exe"
+    "mac_arm64": "https://github.com/remind1990/dca-releases/releases/download/v1.4.2/Dating-Chat-Assistant-1.4.2-AppleSilicon.dmg",
+    "mac_x64": "https://github.com/remind1990/dca-releases/releases/download/v1.4.2/Dating-Chat-Assistant-1.4.2-Intel.dmg",
+    "mac_catalina": "https://github.com/remind1990/dca-releases/releases/download/v1.4.2/Dating-Chat-Assistant-1.4.2-Catalina-Intel.dmg",
+    "win": "https://github.com/remind1990/dca-releases/releases/download/v1.4.2/Dating.Chat.Assistant.Setup.1.4.2.exe"
   }
 }
